@@ -73,8 +73,8 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      border-bottom: 1px solid rgba(216, 223, 218, 0.85);
-      background: rgba(251, 250, 246, 0.96);
+      border-bottom: 1px solid #8f1820;
+      background: #b4232a;
       backdrop-filter: blur(12px);
     }
 
@@ -126,13 +126,33 @@
     }
 
     .nav-links a {
-      color: var(--muted);
+      color: var(--white);
       font-size: 0.95rem;
       font-weight: 700;
     }
 
     .nav-links a:hover {
-      color: var(--green-700);
+      color: #ffe0e2;
+    }
+
+    .site-header .brand {
+      color: var(--white);
+    }
+
+    .site-header .brand-mark {
+      background: var(--white);
+      color: #b4232a;
+    }
+
+    .site-header .button {
+      border-color: var(--white);
+      background: var(--white);
+      color: #8f1820;
+    }
+
+    .site-header .button:hover {
+      background: #ffecef;
+      box-shadow: 0 10px 24px rgba(79, 9, 14, 0.20);
     }
 
     .button {
